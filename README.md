@@ -25,13 +25,13 @@ Remote diagnostics for railway points and level crossings, from sensor to remain
 <tr>
 <td width="50%">
 
-### 🛡️ Presidio
+### 🔧 Reparo
 H24 technical assistance for signalling maintenance: diagnostics, guided troubleshooting, upgrade campaigns, warranty KPIs.
 
 `Python` `FastAPI` `8D` · 🔒 private
 
 </td>
-<td width="50%"><img src="assets/presidio.gif" alt="Presidio signalling technical assistance" width="100%"></td>
+<td width="50%"><img src="assets/reparo.gif" alt="Reparo signalling technical assistance" width="100%"></td>
 </tr>
 <tr>
 <td width="50%"><img src="assets/sonorus.gif" alt="Sonorus meeting transcription" width="100%"></td>
