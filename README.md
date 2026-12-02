@@ -12,10 +12,10 @@
 
 <table>
 <tr>
-<td width="50%"><img src="assets/trackwatch.gif" alt="TrackWatch railway maintenance console" width="100%"></td>
+<td width="50%"><img src="assets/protego.gif" alt="Protego railway maintenance console" width="100%"></td>
 <td width="50%">
 
-### 🚆 [TrackWatch](https://github.com/bbaldini/trackwatch)
+### 🛡️ [Protego](https://github.com/bbaldini/protego)
 Remote diagnostics for railway points and level crossings, from sensor to remaining useful life.
 
 `Python` `FastAPI` `IoT` `V&V` · ✅ public
