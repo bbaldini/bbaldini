@@ -12,10 +12,10 @@
 
 <table>
 <tr>
-<td width="50%"><img src="assets/priori.gif" alt="Priori railway maintenance console" width="100%"></td>
+<td width="50%"><img src="assets/trackwatch.gif" alt="TrackWatch railway maintenance console" width="100%"></td>
 <td width="50%">
 
-### 🚆 [Priori](https://github.com/bbaldini/priori)
+### 🚆 [TrackWatch](https://github.com/bbaldini/trackwatch)
 Remote diagnostics for railway points and level crossings, from sensor to remaining useful life.
 
 `Python` `FastAPI` `IoT` `V&V` · ✅ public
