@@ -69,26 +69,16 @@ Early prediction of Alzheimer's disease on a secure health data platform.
 <tr>
 <td width="50%">
 
-### 🫧 ADAPT-AI · Synthetic biodigester
-Foam detection in a biogas digester: an Arduino Nicla Vision on site, plus a synthetic twin for training.
-
-`Nicla Vision` `Blender` `PyTorch` `HPC` · 🔒 private
-
-</td>
-<td width="50%"><img src="assets/adapt.gif" alt="ADAPT-AI synthetic biodigester" width="100%"></td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/agcwt.gif" alt="AG-CWT" width="100%"></td>
-<td width="50%">
-
 ### 📈 AG-CWT
 Acoustic-emission analysis and source localisation.
 
 `Python` · 🔒 paper in preparation
 
 </td>
+<td width="50%"><img src="assets/agcwt.gif" alt="AG-CWT" width="100%"></td>
 </tr>
 <tr>
+<td width="50%"><img src="assets/pylo.gif" alt="Pylo shift planner" width="100%"></td>
 <td width="50%">
 
 ### 🦠 Pylo
@@ -97,7 +87,6 @@ A shift planner for a hospital ward, with a synced mobile app for doctors.
 `Python` `JavaScript` `Ollama` `Claude` · 🔒 private
 
 </td>
-<td width="50%"><img src="assets/pylo.gif" alt="Pylo shift planner" width="100%"></td>
 </tr>
 </table>
 
