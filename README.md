@@ -70,9 +70,9 @@ Early prediction of Alzheimer's disease on a secure health data platform.
 <td width="50%">
 
 ### 🫧 ADAPT-AI · Synthetic biodigester
-Foam detection in a biogas digester, with a synthetic twin for training.
+Foam detection in a biogas digester: an Arduino Nicla Vision on site, plus a synthetic twin for training.
 
-`Blender` `Python` `PyTorch` `HPC` · 🔒 private
+`Nicla Vision` `Blender` `PyTorch` `HPC` · 🔒 private
 
 </td>
 <td width="50%"><img src="assets/adapt.gif" alt="ADAPT-AI synthetic biodigester" width="100%"></td>
@@ -91,40 +91,19 @@ Acoustic-emission analysis and source localisation.
 <tr>
 <td width="50%">
 
-### 🔮 Revelio
-A personal, local research radar.
-
-`FastAPI` `Ollama` `SQLite` · 🔒 private
-
-</td>
-<td width="50%"><img src="assets/revelio.gif" alt="Revelio research radar" width="100%"></td>
-</tr>
-<tr>
-<td width="50%"><img src="assets/pylo.gif" alt="Pylo shift planner" width="100%"></td>
-<td width="50%">
-
 ### 🦠 Pylo
 A shift planner for a hospital ward, with a synced mobile app for doctors.
 
 `Python` `JavaScript` `Ollama` `Claude` · 🔒 private
 
 </td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏦 Gringott
-An offline personal-finance app with a local assistant.
-
-`Python` `JavaScript` `Ollama` · 🔒 private
-
-</td>
-<td width="50%"><img src="assets/gringott.gif" alt="Gringott app tour" width="100%"></td>
+<td width="50%"><img src="assets/pylo.gif" alt="Pylo shift planner" width="100%"></td>
 </tr>
 </table>
 
 ### 🧰 Also
-- **lamb-wave-surrogate**: guided-wave surrogate model · 🔒
+- **Revelio**: a personal, local research radar · 🔒
+- **Gringott**: an offline personal-finance app with a local assistant · 🔒
 - **[ding-claude](https://github.com/bbaldini/ding-claude)**: it tells you when Claude has finished its task · ✅
 
 <sub>Names and data shown in the demo animations are invented.</sub>
