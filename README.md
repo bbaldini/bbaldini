@@ -25,10 +25,10 @@ Remote diagnostics for railway points and level crossings, from sensor to remain
 <tr>
 <td width="50%">
 
-### 🔧 Reparo
+### 🔧 [Reparo](https://github.com/bbaldini/reparo)
 H24 technical assistance for signalling maintenance: diagnostics, guided troubleshooting, upgrade campaigns, warranty KPIs.
 
-`Python` `FastAPI` `8D` · 🔒 private
+`Python` `FastAPI` `8D` · ✅ public
 
 </td>
 <td width="50%"><img src="assets/reparo.gif" alt="Reparo signalling technical assistance" width="100%"></td>
